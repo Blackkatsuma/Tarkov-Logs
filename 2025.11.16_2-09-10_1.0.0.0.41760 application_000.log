@@ -1,0 +1,1658 @@
+2025-11-16 02:09:12.131 -05:00|1.0.0.0.41760|Info|application|Application awaken, updateQueue:'Update'
+2025-11-16 02:09:12.131 -05:00|1.0.0.0.41760|Info|application|Assert.raiseExceptions:'True'
+2025-11-16 02:09:12.132 -05:00|1.0.0.0.41760|Info|application|driveType:SSD swapDriveType:HDD
+2025-11-16 02:09:16.502 -05:00|1.0.0.0.41760|Info|application|NVIDIA Reflex is available on this machine, Status: NvReflex_OK.
+2025-11-16 02:09:20.677 -05:00|1.0.0.0.41760|Info|application|Game settings:
+{
+  "Language": "en",
+  "SelectedMemberCategory": "Default",
+  "QuickSlotsVisibility": "Autohide",
+  "StaminaVisibility": "Autohide",
+  "HealthVisibility": "Autohide",
+  "HealthColor": "WhiteToRed",
+  "NotificationTransportType": "Default",
+  "ConnectionType": "Default",
+  "HighlightScope": "All",
+  "FieldOfView": 75,
+  "HeadBobbing": 0.2,
+  "AutoEmptyWorkingSet": true,
+  "SetAffinityToLogicalCores": false,
+  "EnableHideoutPreload": false,
+  "StreamerModeEnabled": false,
+  "BlockGroupInvites": false,
+  "ItemQuickUseMode": "InRaidAndInLobby",
+  "PriorityWindowMode": "Auto",
+  "AutoVaultingMode": "Hotkey",
+  "ContinuousHealMode": "Disabled",
+  "QuestItemNotificationMode": "Enabled",
+  "WishlistNotificationsType": "All",
+  "AutoAddToWishlist": "AllHideout",
+  "MalfunctionVisability": true,
+  "TradingIntermediateScreen": false,
+  "RagfairLinesCount": 15,
+  "EnvironmentUiType": "LaboratoryEnvironmentUiType",
+  "TacticalInputMode": "Press"
+}
+2025-11-16 02:09:20.677 -05:00|1.0.0.0.41760|Info|application|Sound settings:
+{
+  "OverallVolume": 10,
+  "InterfaceVolume": 10,
+  "ChatVolume": 0,
+  "MusicVolume": 0,
+  "HideoutVolume": 10,
+  "MusicOnRaidEnd": true,
+  "VoipEnabled": true,
+  "VoipDevice": "Default",
+  "VoiceChatVolume": 100,
+  "MicrophoneSensitivity": 1,
+  "DenoiseAmount": "Moderate"
+}
+2025-11-16 02:09:20.677 -05:00|1.0.0.0.41760|Info|application|PostFx settings:
+{
+  "EnablePostFx": false,
+  "Brightness": 0,
+  "Saturation": 0,
+  "Clarity": 0,
+  "Colorfulness": 0,
+  "LumaSharpen": 0,
+  "AdaptiveSharpen": 0,
+  "ColorFilterType": "Jason",
+  "Intensity": 50,
+  "ColorBlindnessType": "None",
+  "ColorBlindnessIntensity": 0
+}
+2025-11-16 02:09:20.678 -05:00|1.0.0.0.41760|Info|application|Graphics settings:
+{
+  "Stored": [
+    {
+      "Index": 0,
+      "FullScreenResolution": {
+        "Width": 1920,
+        "Height": 1080
+      },
+      "FullScreenAspectRatio": {
+        "X": 16,
+        "Y": 9
+      },
+      "WindowResolution": {
+        "Width": 1904,
+        "Height": 1001
+      },
+      "WindowAspectRatio": {
+        "X": 19,
+        "Y": 10
+      }
+    }
+  ],
+  "DisplaySettings": {
+    "Display": 0,
+    "FullScreenMode": 1,
+    "Resolution": {
+      "Width": 1920,
+      "Height": 1080
+    },
+    "AspectRatio": {
+      "X": 16,
+      "Y": 9
+    }
+  },
+  "GraphicsQuality": 0,
+  "ShadowsQuality": 1,
+  "TextureQuality": 1,
+  "CloudsQuality": "Low",
+  "SDMode": null,
+  "VSync": false,
+  "LobbyFramerate": 60,
+  "GameFramerate": 120,
+  "DisableGameFramerateLimit": false,
+  "SuperSampling": "Off",
+  "AnisotropicFiltering": "Disable",
+  "OverallVisibility": 1000.0,
+  "LodBias": 3.0,
+  "MipStreamingBufferSize": 32,
+  "MipStreamingIOCount": 768,
+  "Ssao": "FastestPerformance",
+  "Sharpen": 0.6,
+  "SSR": "Low",
+  "AntiAliasing": "TAA_Low",
+  "NVidiaReflex": "Off",
+  "HighQualityFog": false,
+  "GrassShadow": false,
+  "ChromaticAberrations": true,
+  "Noise": true,
+  "ZBlur": false,
+  "HighQualityColor": true,
+  "MipStreaming": false,
+  "SdTarkovStreets": false,
+  "VolumetricLight": "Off",
+  "DLSSMode": "Off",
+  "FSR2Mode": "Off",
+  "FSR3Mode": "Balanced",
+  "DLSSPreset": "Default",
+  "InApplyDisplaySettingsProcess": false,
+  "DLSSEnabled": false,
+  "FSR2Enabled": false,
+  "FSR3Enabled": true,
+  "ShadowDistance": 40.0,
+  "SuperSamplingFactor": 1.0
+}
+2025-11-16 02:09:20.683 -05:00|1.0.0.0.41760|Info|application|Control settings:
+{
+  "InvertedXAxis": false,
+  "InvertedYAxis": false,
+  "MouseSensitivity": 0.7,
+  "MouseAimingSensitivity": 0.5,
+  "DoubleClickTimeout": 0.3,
+  "OpticSensitivity": 1.0,
+  "axisBindings": [
+    {
+      "axisName": "MoveX",
+      "pairs": [
+        {
+          "positive": {
+            "keyCode": [
+              "D"
+            ]
+          },
+          "negative": {
+            "keyCode": [
+              "A"
+            ]
+          }
+        },
+        {
+          "positive": {
+            "keyCode": []
+          },
+          "negative": {
+            "keyCode": []
+          }
+        }
+      ]
+    },
+    {
+      "axisName": "MoveY",
+      "pairs": [
+        {
+          "positive": {
+            "keyCode": [
+              "W"
+            ]
+          },
+          "negative": {
+            "keyCode": [
+              "S"
+            ]
+          }
+        },
+        {
+          "positive": {
+            "keyCode": []
+          },
+          "negative": {
+            "keyCode": []
+          }
+        }
+      ]
+    },
+    {
+      "axisName": "TurnX",
+      "pairs": [
+        {
+          "positive": {
+            "isAxis": true,
+            "keyCode": [],
+            "axisName": "Mouse X",
+            "positiveAxis": true,
+            "sensitivity": 5.0
+          },
+          "negative": {
+            "isAxis": true,
+            "keyCode": [],
+            "axisName": "Mouse X",
+            "sensitivity": 5.0
+          }
+        },
+        {
+          "positive": {
+            "keyCode": []
+          },
+          "negative": {
+            "keyCode": []
+          }
+        }
+      ]
+    },
+    {
+      "axisName": "TurnY",
+      "pairs": [
+        {
+          "positive": {
+            "isAxis": true,
+            "keyCode": [],
+            "axisName": "Mouse Y",
+            "sensitivity": 5.0
+          },
+          "negative": {
+            "isAxis": true,
+            "keyCode": [],
+            "axisName": "Mouse Y",
+            "positiveAxis": true,
+            "sensitivity": 5.0
+          }
+        },
+        {
+          "positive": {
+            "keyCode": []
+          },
+          "negative": {
+            "keyCode": []
+          }
+        }
+      ]
+    },
+    {
+      "axisName": "LookX",
+      "pairs": [
+        {
+          "positive": {
+            "isAxis": true,
+            "keyCode": [],
+            "axisName": "Mouse X",
+            "positiveAxis": true,
+            "sensitivity": 5.0
+          },
+          "negative": {
+            "isAxis": true,
+            "keyCode": [],
+            "axisName": "Mouse X",
+            "sensitivity": 5.0
+          }
+        },
+        {
+          "positive": {
+            "keyCode": []
+          },
+          "negative": {
+            "keyCode": []
+          }
+        }
+      ]
+    },
+    {
+      "axisName": "LookY",
+      "pairs": [
+        {
+          "positive": {
+            "isAxis": true,
+            "keyCode": [],
+            "axisName": "Mouse Y",
+            "sensitivity": 5.0
+          },
+          "negative": {
+            "isAxis": true,
+            "keyCode": [],
+            "axisName": "Mouse Y",
+            "positiveAxis": true,
+            "sensitivity": 5.0
+          }
+        },
+        {
+          "positive": {
+            "keyCode": []
+          },
+          "negative": {
+            "keyCode": []
+          }
+        }
+      ]
+    },
+    {
+      "axisName": "LeanX",
+      "pairs": [
+        {
+          "positive": {
+            "keyCode": [
+              "D",
+              "LeftAlt"
+            ],
+            "positiveAxis": true,
+            "sensitivity": 5.0
+          },
+          "negative": {
+            "keyCode": [
+              "A",
+              "LeftAlt"
+            ],
+            "positiveAxis": true,
+            "sensitivity": 5.0
+          }
+        },
+        {
+          "positive": {
+            "keyCode": []
+          },
+          "negative": {
+            "keyCode": []
+          }
+        }
+      ]
+    }
+  ],
+  "keyBindings": [
+    {
+      "keyName": "LeanLockRight",
+      "variants": [
+        {
+          "keyCode": [
+            "E"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Continuous"
+    },
+    {
+      "keyName": "LeanLockLeft",
+      "variants": [
+        {
+          "keyCode": [
+            "Q"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Continuous"
+    },
+    {
+      "keyName": "Walk",
+      "variants": [
+        {
+          "keyCode": [
+            "CapsLock"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "Sprint",
+      "variants": [
+        {
+          "keyCode": [
+            "LeftShift"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "Jump",
+      "variants": [
+        {
+          "keyCode": [
+            "Space"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Release"
+    },
+    {
+      "keyName": "Vaulting",
+      "variants": [
+        {
+          "keyCode": [
+            "Space"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Continuous"
+    },
+    {
+      "keyName": "Duck",
+      "variants": [
+        {
+          "keyCode": [
+            "C"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Release"
+    },
+    {
+      "keyName": "Prone",
+      "variants": [
+        {
+          "keyCode": [
+            "X"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "StepRight",
+      "variants": [
+        {
+          "keyCode": [
+            "E",
+            "LeftAlt"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Continuous"
+    },
+    {
+      "keyName": "StepLeft",
+      "variants": [
+        {
+          "keyCode": [
+            "Q",
+            "LeftAlt"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Continuous"
+    },
+    {
+      "keyName": "BlindShootAbove",
+      "variants": [
+        {
+          "keyCode": [
+            "W",
+            "LeftAlt"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Continuous"
+    },
+    {
+      "keyName": "BlindShootRight",
+      "variants": [
+        {
+          "keyCode": [
+            "S",
+            "LeftAlt"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Continuous"
+    },
+    {
+      "keyName": "NextWalkPose",
+      "variants": [
+        {
+          "isAxis": true,
+          "keyCode": [
+            "C"
+          ],
+          "axisName": "Mouse Scroll",
+          "positiveAxis": true
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "PreviousWalkPose",
+      "variants": [
+        {
+          "isAxis": true,
+          "keyCode": [
+            "C"
+          ],
+          "axisName": "Mouse Scroll"
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "LeftStance",
+      "variants": [
+        {
+          "keyCode": [
+            "Mouse4"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "Next",
+      "variants": [
+        {
+          "isAxis": true,
+          "keyCode": [],
+          "axisName": "Mouse Scroll",
+          "positiveAxis": true
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "Previous",
+      "variants": [
+        {
+          "isAxis": true,
+          "keyCode": [],
+          "axisName": "Mouse Scroll"
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "WeaponMounting",
+      "variants": [
+        {
+          "keyCode": [
+            "V"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "Shoot",
+      "variants": [
+        {
+          "keyCode": [
+            "Mouse0"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Continuous"
+    },
+    {
+      "keyName": "Aim",
+      "variants": [
+        {
+          "keyCode": [
+            "Mouse1"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "ReloadWeapon",
+      "variants": [
+        {
+          "keyCode": [
+            "R"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Release"
+    },
+    {
+      "keyName": "QuickReloadWeapon",
+      "variants": [
+        {
+          "keyCode": [
+            "R"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "DoubleClick"
+    },
+    {
+      "keyName": "ShootingMode",
+      "variants": [
+        {
+          "keyCode": [
+            "B"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "ForceAutoWeaponMode",
+      "variants": [
+        {
+          "keyCode": [
+            "B"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "DoubleClick"
+    },
+    {
+      "keyName": "CheckFireMode",
+      "variants": [
+        {
+          "keyCode": [
+            "B",
+            "LeftAlt"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "NextMagazine",
+      "variants": [
+        {
+          "isAxis": true,
+          "keyCode": [
+            "R"
+          ],
+          "axisName": "Mouse Scroll",
+          "positiveAxis": true
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "PreviousMagazine",
+      "variants": [
+        {
+          "isAxis": true,
+          "keyCode": [
+            "R"
+          ],
+          "axisName": "Mouse Scroll"
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "UnloadMagazine",
+      "variants": [
+        {
+          "keyCode": [
+            "R",
+            "LeftAlt"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "CheckAmmo",
+      "variants": [
+        {
+          "keyCode": [
+            "R",
+            "LeftShift"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "CheckChamber",
+      "variants": [
+        {
+          "keyCode": [
+            "T",
+            "LeftShift"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "ChamberUnload",
+      "variants": [
+        {
+          "keyCode": [
+            "R",
+            "LeftControl"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "ChangeAimScope",
+      "variants": [
+        {
+          "keyCode": [
+            "Mouse1",
+            "LeftControl"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "ChangeAimScopeMagnification",
+      "variants": [
+        {
+          "keyCode": [
+            "Mouse1",
+            "LeftAlt"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "OpticCalibrationSwitchUp",
+      "variants": [
+        {
+          "keyCode": [
+            "PageUp"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "OpticCalibrationSwitchDown",
+      "variants": [
+        {
+          "keyCode": [
+            "PageDown"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "ScopeZoomIn",
+      "variants": [
+        {
+          "isAxis": true,
+          "keyCode": [
+            "LeftAlt"
+          ],
+          "axisName": "Mouse Scroll",
+          "positiveAxis": true
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "ScopeZoomOut",
+      "variants": [
+        {
+          "isAxis": true,
+          "keyCode": [
+            "LeftAlt"
+          ],
+          "axisName": "Mouse Scroll"
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "ExamineWeapon",
+      "variants": [
+        {
+          "keyCode": [
+            "L"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "FoldStock",
+      "variants": [
+        {
+          "keyCode": [
+            "L",
+            "LeftAlt"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "ToggleBipods",
+      "variants": [
+        {
+          "keyCode": [
+            "V",
+            "LeftControl"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "PrimaryWeaponFirst",
+      "variants": [
+        {
+          "keyCode": [
+            "Alpha2"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "PrimaryWeaponSecond",
+      "variants": [
+        {
+          "keyCode": [
+            "Alpha3"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "Knife",
+      "variants": [
+        {
+          "keyCode": [
+            "U"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "SecondaryWeapon",
+      "variants": [
+        {
+          "keyCode": [
+            "Alpha1"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "QuickSecondaryWeapon",
+      "variants": [
+        {
+          "keyCode": [
+            "Alpha1"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "DoubleClick"
+    },
+    {
+      "keyName": "QuickKnife",
+      "variants": [
+        {
+          "keyCode": [
+            "U"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "DoubleClick"
+    },
+    {
+      "keyName": "ThrowGrenade",
+      "variants": [
+        {
+          "keyCode": [
+            "G"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "ToggleGoggles",
+      "variants": [
+        {
+          "keyCode": [
+            "N"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "ToggleVoip",
+      "variants": [
+        {
+          "keyCode": []
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "PushToTalk",
+      "variants": [
+        {
+          "keyCode": [
+            "K"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Continuous"
+    },
+    {
+      "keyName": "Tactical",
+      "variants": [
+        {
+          "keyCode": [
+            "T"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "NextTacticalDevice",
+      "variants": [
+        {
+          "keyCode": [
+            "T",
+            "LeftControl"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "ToggleHeadLight",
+      "variants": [
+        {
+          "keyCode": [
+            "H"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Release"
+    },
+    {
+      "keyName": "SwitchHeadLight",
+      "variants": [
+        {
+          "keyCode": [
+            "H",
+            "LeftControl"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Release"
+    },
+    {
+      "keyName": "ToggleTacticalInteraction",
+      "variants": [
+        {
+          "keyCode": [
+            "T",
+            "B"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "Nidnod",
+      "variants": [
+        {
+          "keyCode": [
+            "Mouse2"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Release"
+    },
+    {
+      "keyName": "WatchTime",
+      "variants": [
+        {
+          "keyCode": [
+            "O"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "Interact",
+      "variants": [
+        {
+          "keyCode": [
+            "F"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Continuous"
+    },
+    {
+      "keyName": "ThrowItem",
+      "variants": [
+        {
+          "keyCode": [
+            "Delete"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "DropBackpack",
+      "variants": [
+        {
+          "keyCode": [
+            "Z"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "DoubleClick"
+    },
+    {
+      "keyName": "Breath",
+      "variants": [
+        {
+          "keyCode": [
+            "LeftAlt"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "Mumble",
+      "variants": [
+        {
+          "keyCode": [
+            "Y"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "DoubleClick"
+    },
+    {
+      "keyName": "MumbleDropdown",
+      "variants": [
+        {
+          "keyCode": [
+            "Y"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Continuous"
+    },
+    {
+      "keyName": "MumbleQuick",
+      "variants": [
+        {
+          "keyCode": [
+            "Y"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Release"
+    },
+    {
+      "keyName": "WatchTimerAndExits",
+      "variants": [
+        {
+          "keyCode": [
+            "O"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "DoubleClick"
+    },
+    {
+      "keyName": "Inventory",
+      "variants": [
+        {
+          "keyCode": [
+            "Tab"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "Slot4",
+      "variants": [
+        {
+          "keyCode": [
+            "Alpha4"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Release"
+    },
+    {
+      "keyName": "Slot5",
+      "variants": [
+        {
+          "keyCode": [
+            "Alpha5"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Release"
+    },
+    {
+      "keyName": "Slot6",
+      "variants": [
+        {
+          "keyCode": [
+            "Alpha6"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Release"
+    },
+    {
+      "keyName": "Slot7",
+      "variants": [
+        {
+          "keyCode": [
+            "Alpha7"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Release"
+    },
+    {
+      "keyName": "Slot8",
+      "variants": [
+        {
+          "keyCode": [
+            "Alpha8"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Release"
+    },
+    {
+      "keyName": "Slot9",
+      "variants": [
+        {
+          "keyCode": [
+            "Alpha9"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Release"
+    },
+    {
+      "keyName": "Slot0",
+      "variants": [
+        {
+          "keyCode": [
+            "Alpha0"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Release"
+    },
+    {
+      "keyName": "Recorder",
+      "variants": [
+        {
+          "keyCode": [
+            "M"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Release"
+    },
+    {
+      "keyName": "MakeScreenshot",
+      "variants": [
+        {
+          "keyCode": [
+            "SysReq"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "ToggleInfo",
+      "variants": [
+        {
+          "keyCode": [
+            "I"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "Console",
+      "variants": [
+        {
+          "keyCode": [
+            "BackQuote"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "ChangePointOfView",
+      "variants": [
+        {
+          "keyCode": [
+            "Home"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "TogglePinMode",
+      "variants": [
+        {
+          "keyCode": [
+            "P"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "ToggleLockMode",
+      "variants": [
+        {
+          "keyCode": [
+            "L"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "PressThrowGrenade",
+      "variants": [
+        {
+          "keyCode": [
+            "G"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Release"
+    },
+    {
+      "keyName": "PressSlot4",
+      "variants": [
+        {
+          "keyCode": [
+            "Alpha4"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "PressSlot5",
+      "variants": [
+        {
+          "keyCode": [
+            "Alpha5"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "PressSlot6",
+      "variants": [
+        {
+          "keyCode": [
+            "Alpha6"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "PressSlot7",
+      "variants": [
+        {
+          "keyCode": [
+            "Alpha7"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "PressSlot8",
+      "variants": [
+        {
+          "keyCode": [
+            "Alpha8"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "PressSlot9",
+      "variants": [
+        {
+          "keyCode": [
+            "Alpha9"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "PressSlot0",
+      "variants": [
+        {
+          "keyCode": [
+            "Alpha0"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Press"
+    },
+    {
+      "keyName": "ReleaseTactical",
+      "variants": [
+        {
+          "keyCode": [
+            "T"
+          ]
+        },
+        {
+          "keyCode": []
+        }
+      ],
+      "pressType": "Release"
+    }
+  ]
+}
+2025-11-16 02:09:23.872 -05:00|1.0.0.0.41760|Info|application|Session mode: Regular
+2025-11-16 02:09:44.614 -05:00|1.0.0.0.41760|Info|application|SelectProfile ProfileId:5ea6e6393431850f1b36d000 AccountId:4453548
+2025-11-16 02:09:58.219 -05:00|1.0.0.0.41760|Debug|application|Start loading dll 'E:/BattleStateGames/EFT/EscapeFromTarkov_Data/../BattlEye/BEClient_x64.dll'
+2025-11-16 02:09:58.822 -05:00|1.0.0.0.41760|Debug|application|SUCCESS: loading dll 'E:/BattleStateGames/EFT/EscapeFromTarkov_Data/../BattlEye/BEClient_x64.dll'
+2025-11-16 02:09:58.823 -05:00|1.0.0.0.41760|Debug|application|Getting Proc Address for 'Init', dllPtr:'140729529729024'
+2025-11-16 02:09:58.823 -05:00|1.0.0.0.41760|Debug|application|SUCCESS: getting proc address 'Init', dllPtr:'140729529729024'
+2025-11-16 02:09:58.823 -05:00|1.0.0.0.41760|Debug|application|Getting Proc Address for 'GetVer', dllPtr:'140729529729024'
+2025-11-16 02:09:58.823 -05:00|1.0.0.0.41760|Debug|application|SUCCESS: getting proc address 'GetVer', dllPtr:'140729529729024'
+2025-11-16 02:09:58.823 -05:00|1.0.0.0.41760|Debug|application|Init: pstrGameVersion: Escape from Tarkov 1.0.0.0.41760, uiAddress: 0, usPort: 0
+2025-11-16 02:09:58.833 -05:00|1.0.0.0.41760|Info|application|Initialized (v1.249)
+2025-11-16 02:09:58.834 -05:00|1.0.0.0.41760|Info|application|BEClient inited successfully
+2025-11-16 02:09:58.984 -05:00|1.0.0.0.41760|Info|application|Config entry: GameID eft
+2025-11-16 02:09:58.984 -05:00|1.0.0.0.41760|Info|application|Config entry: MasterPort 17000
+2025-11-16 02:09:59.120 -05:00|1.0.0.0.41760|Info|application|Disposing BEClient
+2025-11-16 02:09:59.120 -05:00|1.0.0.0.41760|Info|application|BEClient exit
+2025-11-16 02:09:59.221 -05:00|1.0.0.0.41760|Info|application|BEClient exit successfully
+2025-11-16 02:09:59.221 -05:00|1.0.0.0.41760|Debug|application|Releasing dll '140729529729024'
+2025-11-16 02:09:59.342 -05:00|1.0.0.0.41760|Debug|application|SUCCESS: Dll released with code '1'
+2025-11-16 02:09:59.772 -05:00|1.0.0.0.41760|Debug|application|totalMemoryBeforeCleanUp 808.8711
+2025-11-16 02:09:59.772 -05:00|1.0.0.0.41760|Debug|application|GC::Collect
+2025-11-16 02:10:00.127 -05:00|1.0.0.0.41760|Debug|application|GC::Collect Aggressive
+2025-11-16 02:10:00.836 -05:00|1.0.0.0.41760|Debug|application|collectedMemoryGB 1.9375
+2025-11-16 02:10:17.267 -05:00|1.0.0.0.41760|Debug|application|Matching with group id: 
+2025-11-16 02:10:17.268 -05:00|1.0.0.0.41760|Info|application|ClientMetricsEvents():45.8
+2025-11-16 02:10:18.464 -05:00|1.0.0.0.41760|Info|application|scene preset path:maps/shopping_mall.bundle rcid:Shopping_Mall.ScenesPreset.asset
+2025-11-16 02:10:18.464 -05:00|1.0.0.0.41760|Debug|application|TRACE-NetworkGameMatching G
+2025-11-16 02:10:20.521 -05:00|1.0.0.0.41760|Debug|application|TRACE-NetworkGameMatching H
+2025-11-16 02:10:20.523 -05:00|1.0.0.0.41760|Debug|application|TRACE-NetworkGameMatching I
+2025-11-16 02:10:45.106 -05:00|1.0.0.0.41760|Info|application|MatchingCompleted:19.75 real:27.83 diff:8.08
+2025-11-16 02:10:49.576 -05:00|1.0.0.0.41760|Info|application|LocationLoaded:23.09 real:32.3 diff:9.2
+2025-11-16 02:10:49.647 -05:00|1.0.0.0.41760|Info|application|GamePrepared:23.23 real:32.37 diff:9.13
+2025-11-16 02:10:49.647 -05:00|1.0.0.0.41760|Debug|application|TRACE-NetworkGameCreate 0
+2025-11-16 02:10:49.647 -05:00|1.0.0.0.41760|Debug|application|TRACE-NetworkGameCreate 2
+2025-11-16 02:10:50.008 -05:00|1.0.0.0.41760|Debug|application|TRACE-NetworkGameCreate 3
+2025-11-16 02:10:50.008 -05:00|1.0.0.0.41760|Debug|application|TRACE-NetworkGameCreate profileStatus: 'Profileid: 5ea6e6393431850f1b36cfff, Status: Busy, RaidMode: Online, Ip: 148.72.169.27, Port: 17011, Location: Interchange, Sid: US-STL01G011_6919737b7d1be19a85104c10_16.11.25_09-47-23, GameMode: deathmatch, shortId: N5LGJ9'
+2025-11-16 02:10:50.011 -05:00|1.0.0.0.41760|Debug|application|TRACE-NetworkGameCreate 4
+2025-11-16 02:10:50.016 -05:00|1.0.0.0.41760|Info|application|GameCreated:23.59(0.36) real:32.74(0.37) diff:9.15
+2025-11-16 02:10:50.016 -05:00|1.0.0.0.41760|Debug|application|TRACE-NetworkGameCreate 5

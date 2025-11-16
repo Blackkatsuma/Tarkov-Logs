@@ -1,0 +1,27 @@
+2025-11-16 02:09:57.792 -05:00|1.0.0.0.41760|Error|errors|<b>Locale</b>. Trying to add duplicate: MiamiEnvironmentUiType
+UnityEngine.Debug:LogError(Object)
+EFT.LocalizationManager:ConvertToLocale(Dictionary`2)
+EFT.LocalizationManager:UpdateLocales(String, Dictionary`2, Boolean)
+EFT.<ReloadBackendLocale>d__1:MoveNext()
+System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+<Send>d__30`1:MoveNext()
+System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+<SendLegacy>d__36`1:MoveNext()
+System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+<Send>d__29`1:MoveNext()
+System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+<SendAndHandleRetries>d__31`1:MoveNext()
+System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+<ExecuteRequest>d__33`1:MoveNext()
+System.Threading.Tasks.Task`1:TrySetResult(TResult)
+Diz.Utils.<>c__DisplayClass10_1`1:<RunOnBackgroundThread>b__1()
+Diz.Utils.TaskWorker:CheckForFinishedTasks()
+
+2025-11-16 02:10:22.890 -05:00|1.0.0.0.41760|Error|errors|seasons|Can't find SeasonsMaterialsFixer.Instance
+2025-11-16 02:10:22.966 -05:00|1.0.0.0.41760|Error|errors|seasons|Can't find SeasonsMaterialsFixer.Instance
+2025-11-16 02:10:22.966 -05:00|1.0.0.0.41760|Error|errors|seasons|Can't find SeasonsMaterialsFixer.Instance
+2025-11-16 02:10:22.966 -05:00|1.0.0.0.41760|Error|errors|seasons|Can't find SeasonsMaterialsFixer.Instance
+2025-11-16 02:10:22.967 -05:00|1.0.0.0.41760|Error|errors|seasons|Can't find SeasonsMaterialsFixer.Instance
+2025-11-16 02:10:22.967 -05:00|1.0.0.0.41760|Error|errors|seasons|Can't find SeasonsMaterialsFixer.Instance
+2025-11-16 02:10:22.967 -05:00|1.0.0.0.41760|Error|errors|seasons|Can't find SeasonsMaterialsFixer.Instance
+2025-11-16 02:10:22.967 -05:00|1.0.0.0.41760|Error|errors|seasons|Can't find SeasonsMaterialsFixer.Instance

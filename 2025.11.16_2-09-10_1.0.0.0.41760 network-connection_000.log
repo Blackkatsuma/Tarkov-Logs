@@ -1,0 +1,6 @@
+2025-11-16 02:10:50.044 -05:00|1.0.0.0.41760|Info|network-connection|Connect (address: 148.72.169.27:17011)
+2025-11-16 02:10:50.044 -05:00|1.0.0.0.41760|Info|network-connection|Exit to the 'Initial' state (address: 148.72.169.27:17011)
+2025-11-16 02:10:50.044 -05:00|1.0.0.0.41760|Info|network-connection|Enter to the 'Connecting' state (address: 148.72.169.27:17011, syn: True, asc: False)
+2025-11-16 02:10:50.044 -05:00|1.0.0.0.41760|Info|network-connection|Send connect (address: 148.72.169.27:17011, syn: True, asc: False)
+2025-11-16 02:10:50.104 -05:00|1.0.0.0.41760|Info|network-connection|Enter to the 'Connected' state (address: 148.72.169.27:17011, syn: False, asc: True)
+2025-11-16 02:10:50.104 -05:00|1.0.0.0.41760|Info|network-connection|Send connect (address: 148.72.169.27:17011, syn: False, asc: True)

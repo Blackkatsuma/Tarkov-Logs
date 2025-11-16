@@ -1,0 +1,118 @@
+2025-11-16 02:09:23.120 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [1]: URL: https://prod-03.escapefromtarkov.com/client/menu/locale/en, crc: . 
+2025-11-16 02:09:23.502 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [1]: URL: https://prod-03.escapefromtarkov.com/client/menu/locale/en, crc: , responseText: .
+2025-11-16 02:09:23.519 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [2]: URL: https://prod-03.escapefromtarkov.com/client/game/mode, crc: . 
+2025-11-16 02:09:23.872 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [2]: URL: https://prod-03.escapefromtarkov.com/client/game/mode, crc: , responseText: .
+2025-11-16 02:09:23.874 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [3]: URL: https://prod.escapefromtarkov.com/client/game/start, crc: . 
+2025-11-16 02:09:24.274 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [3]: URL: https://prod.escapefromtarkov.com/client/game/start, crc: , responseText: .
+2025-11-16 02:09:24.291 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [4]: URL: https://prod.escapefromtarkov.com/client/game/version/validate, crc: . 
+2025-11-16 02:09:24.643 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [4]: URL: https://prod.escapefromtarkov.com/client/game/version/validate, crc: , responseText: .
+2025-11-16 02:09:24.660 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [5]: URL: https://prod.escapefromtarkov.com/client/languages, crc: . 
+2025-11-16 02:09:24.996 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [5]: URL: https://prod.escapefromtarkov.com/client/languages, crc: , responseText: .
+2025-11-16 02:09:25.013 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [6]: URL: https://prod.escapefromtarkov.com/client/game/config, crc: . 
+2025-11-16 02:09:25.484 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [6]: URL: https://prod.escapefromtarkov.com/client/game/config, crc: , responseText: .
+2025-11-16 02:09:25.492 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [7]: URL: https://prod.escapefromtarkov.com/client/items, crc: . 
+2025-11-16 02:09:31.650 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [8]: URL: https://prod-04.escapefromtarkov.com/client/putHWMetrics, crc: . 
+2025-11-16 02:09:32.082 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [8]: URL: https://prod-04.escapefromtarkov.com/client/putHWMetrics, crc: , responseText: .
+2025-11-16 02:09:39.517 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [7]: URL: https://prod.escapefromtarkov.com/client/items, crc: , responseText: .
+2025-11-16 02:09:39.549 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [9]: URL: https://prod-04.escapefromtarkov.com/client/customization, crc: . 
+2025-11-16 02:09:39.579 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [10]: URL: https://prod-04.escapefromtarkov.com/client/globals, crc: . 
+2025-11-16 02:09:39.580 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [11]: URL: https://trading.escapefromtarkov.com/client/trading/api/traderSettings, crc: . 
+2025-11-16 02:09:39.583 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [12]: URL: https://prod-04.escapefromtarkov.com/client/prestige/list, crc: . 
+2025-11-16 02:09:39.584 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [13]: URL: https://prod-04.escapefromtarkov.com/client/quest/getMainQuestsList, crc: . 
+2025-11-16 02:09:39.586 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [14]: URL: https://prod-04.escapefromtarkov.com/client/quest/getMainQuestNotesList, crc: . 
+2025-11-16 02:09:39.588 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [15]: URL: https://prod-04.escapefromtarkov.com/client/variable/group, crc: . 
+2025-11-16 02:09:39.590 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [16]: URL: https://prod-04.escapefromtarkov.com/client/dialogue, crc: . 
+2025-11-16 02:09:39.592 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [17]: URL: https://prod-04.escapefromtarkov.com/client/tape/list, crc: . 
+2025-11-16 02:09:39.594 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [18]: URL: https://prod-04.escapefromtarkov.com/client/subtitle-track/list, crc: . 
+2025-11-16 02:09:39.595 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [19]: URL: https://prod-04.escapefromtarkov.com/client/settings, crc: . 
+2025-11-16 02:09:39.967 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [15]: URL: https://prod-04.escapefromtarkov.com/client/variable/group, crc: , responseText: .
+2025-11-16 02:09:39.984 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [13]: URL: https://prod-04.escapefromtarkov.com/client/quest/getMainQuestsList, crc: , responseText: .
+2025-11-16 02:09:39.984 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [17]: URL: https://prod-04.escapefromtarkov.com/client/tape/list, crc: , responseText: .
+2025-11-16 02:09:40.001 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [18]: URL: https://prod-04.escapefromtarkov.com/client/subtitle-track/list, crc: , responseText: .
+2025-11-16 02:09:40.101 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [12]: URL: https://prod-04.escapefromtarkov.com/client/prestige/list, crc: , responseText: .
+2025-11-16 02:09:40.284 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [19]: URL: https://prod-04.escapefromtarkov.com/client/settings, crc: , responseText: .
+2025-11-16 02:09:40.351 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [14]: URL: https://prod-04.escapefromtarkov.com/client/quest/getMainQuestNotesList, crc: , responseText: .
+2025-11-16 02:09:40.451 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [9]: URL: https://prod-04.escapefromtarkov.com/client/customization, crc: , responseText: .
+2025-11-16 02:09:40.456 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [20]: URL: https://trading.escapefromtarkov.com/client/customization/storage, crc: . 
+2025-11-16 02:09:40.458 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [11]: URL: https://trading.escapefromtarkov.com/client/trading/api/traderSettings, crc: , responseText: .
+2025-11-16 02:09:40.914 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [20]: URL: https://trading.escapefromtarkov.com/client/customization/storage, crc: , responseText: .
+2025-11-16 02:09:42.704 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [10]: URL: https://prod-04.escapefromtarkov.com/client/globals, crc: , responseText: .
+2025-11-16 02:09:43.461 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [16]: URL: https://prod-04.escapefromtarkov.com/client/dialogue, crc: , responseText: .
+2025-11-16 02:09:43.499 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [21]: URL: https://prod-04.escapefromtarkov.com/client/game/profile/list, crc: . 
+2025-11-16 02:09:44.514 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [21]: URL: https://prod-04.escapefromtarkov.com/client/game/profile/list, crc: , responseText: .
+2025-11-16 02:09:44.616 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [22]: URL: https://prod-04.escapefromtarkov.com/client/game/profile/select, crc: . 
+2025-11-16 02:09:44.984 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [22]: URL: https://prod-04.escapefromtarkov.com/client/game/profile/select, crc: , responseText: .
+2025-11-16 02:09:44.987 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [23]: URL: https://prod-04.escapefromtarkov.com/client/profile/status, crc: . 
+2025-11-16 02:09:45.336 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [23]: URL: https://prod-04.escapefromtarkov.com/client/profile/status, crc: , responseText: .
+2025-11-16 02:09:45.362 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [24]: URL: https://prod-04.escapefromtarkov.com/client/handbook/templates, crc: . 
+2025-11-16 02:09:46.114 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [24]: URL: https://prod-04.escapefromtarkov.com/client/handbook/templates, crc: , responseText: .
+2025-11-16 02:09:48.936 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [25]: URL: https://prod-04.escapefromtarkov.com/client/builds/list, crc: . 
+2025-11-16 02:09:49.534 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [25]: URL: https://prod-04.escapefromtarkov.com/client/builds/list, crc: , responseText: .
+2025-11-16 02:09:54.951 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [26]: URL: https://prod-04.escapefromtarkov.com/client/notifier/channel/create, crc: . 
+2025-11-16 02:09:54.960 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [27]: URL: https://prod-04.escapefromtarkov.com/client/profile/status, crc: . 
+2025-11-16 02:09:54.970 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [28]: URL: https://prod.escapefromtarkov.com/client/mail/dialog/list, crc: . 
+2025-11-16 02:09:55.210 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [29]: URL: https://prod-04.escapefromtarkov.com/client/hideout/areas, crc: . 
+2025-11-16 02:09:55.220 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [30]: URL: https://prod-04.escapefromtarkov.com/client/hideout/qte/list, crc: . 
+2025-11-16 02:09:55.231 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [31]: URL: https://prod-04.escapefromtarkov.com/client/hideout/settings, crc: . 
+2025-11-16 02:09:55.242 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [32]: URL: https://prod-04.escapefromtarkov.com/client/hideout/production/recipes, crc: . 
+2025-11-16 02:09:55.253 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [33]: URL: https://prod-04.escapefromtarkov.com/client/hideout/customization/offer/list, crc: . 
+2025-11-16 02:09:55.336 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [27]: URL: https://prod-04.escapefromtarkov.com/client/profile/status, crc: , responseText: .
+2025-11-16 02:09:55.356 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [26]: URL: https://prod-04.escapefromtarkov.com/client/notifier/channel/create, crc: , responseText: .
+2025-11-16 02:09:55.359 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [28]: URL: https://prod.escapefromtarkov.com/client/mail/dialog/list, crc: , responseText: .
+2025-11-16 02:09:55.362 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [34]: URL: https://prod.escapefromtarkov.com/client/friends, crc: . 
+2025-11-16 02:09:55.616 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [30]: URL: https://prod-04.escapefromtarkov.com/client/hideout/qte/list, crc: , responseText: .
+2025-11-16 02:09:55.633 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [31]: URL: https://prod-04.escapefromtarkov.com/client/hideout/settings, crc: , responseText: .
+2025-11-16 02:09:55.633 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [29]: URL: https://prod-04.escapefromtarkov.com/client/hideout/areas, crc: , responseText: .
+2025-11-16 02:09:55.774 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [33]: URL: https://prod-04.escapefromtarkov.com/client/hideout/customization/offer/list, crc: , responseText: .
+2025-11-16 02:09:55.791 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [34]: URL: https://prod.escapefromtarkov.com/client/friends, crc: , responseText: .
+2025-11-16 02:09:55.795 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [35]: URL: https://prod-04.escapefromtarkov.com/client/weather, crc: . 
+2025-11-16 02:09:55.806 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [36]: URL: https://prod-04.escapefromtarkov.com/client/ending/list, crc: . 
+2025-11-16 02:09:55.817 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [37]: URL: https://prod-04.escapefromtarkov.com/client/locale/en, crc: . 
+2025-11-16 02:09:55.828 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [38]: URL: https://prod-04.escapefromtarkov.com/client/locations, crc: . 
+2025-11-16 02:09:55.867 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [32]: URL: https://prod-04.escapefromtarkov.com/client/hideout/production/recipes, crc: , responseText: .
+2025-11-16 02:09:56.170 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [35]: URL: https://prod-04.escapefromtarkov.com/client/weather, crc: , responseText: .
+2025-11-16 02:09:56.203 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [36]: URL: https://prod-04.escapefromtarkov.com/client/ending/list, crc: , responseText: .
+2025-11-16 02:09:57.781 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [37]: URL: https://prod-04.escapefromtarkov.com/client/locale/en, crc: , responseText: .
+2025-11-16 02:09:58.209 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [38]: URL: https://prod-04.escapefromtarkov.com/client/locations, crc: , responseText: .
+2025-11-16 02:09:58.858 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [39]: URL: https://prod-04.escapefromtarkov.com/client/quest/list, crc: . 
+2025-11-16 02:10:00.940 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [39]: URL: https://prod-04.escapefromtarkov.com/client/quest/list, crc: , responseText: .
+2025-11-16 02:10:00.943 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [40]: URL: https://prod-04.escapefromtarkov.com/client/achievement/statistic, crc: . 
+2025-11-16 02:10:01.292 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [40]: URL: https://prod-04.escapefromtarkov.com/client/achievement/statistic, crc: , responseText: .
+2025-11-16 02:10:01.293 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [41]: URL: https://prod-04.escapefromtarkov.com/client/achievement/list, crc: . 
+2025-11-16 02:10:02.128 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [41]: URL: https://prod-04.escapefromtarkov.com/client/achievement/list, crc: , responseText: .
+2025-11-16 02:10:02.144 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [42]: URL: https://prod-04.escapefromtarkov.com/client/tutor-game/check, crc: . 
+2025-11-16 02:10:02.714 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [42]: URL: https://prod-04.escapefromtarkov.com/client/tutor-game/check, crc: , responseText: .
+2025-11-16 02:10:02.716 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [43]: URL: https://prod-04.escapefromtarkov.com/client/server/list, crc: . 
+2025-11-16 02:10:02.737 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [44]: URL: https://prod-04.escapefromtarkov.com/client/match/group/current, crc: . 
+2025-11-16 02:10:02.854 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [45]: URL: https://prod.escapefromtarkov.com/client/mail/dialog/list, crc: . 
+2025-11-16 02:10:03.087 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [43]: URL: https://prod-04.escapefromtarkov.com/client/server/list, crc: , responseText: .
+2025-11-16 02:10:03.138 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [44]: URL: https://prod-04.escapefromtarkov.com/client/match/group/current, crc: , responseText: .
+2025-11-16 02:10:03.238 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [45]: URL: https://prod.escapefromtarkov.com/client/mail/dialog/list, crc: , responseText: .
+2025-11-16 02:10:03.238 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [46]: URL: https://prod.escapefromtarkov.com/client/friends, crc: . 
+2025-11-16 02:10:04.642 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [46]: URL: https://prod.escapefromtarkov.com/client/friends, crc: , responseText: .
+2025-11-16 02:10:04.714 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [47]: URL: https://prod-04.escapefromtarkov.com/client/match/group/current, crc: . 
+2025-11-16 02:10:04.720 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [48]: URL: https://prod-04.escapefromtarkov.com/client/repeatalbeQuests/activityPeriods, crc: . 
+2025-11-16 02:10:05.177 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [47]: URL: https://prod-04.escapefromtarkov.com/client/match/group/current, crc: , responseText: .
+2025-11-16 02:10:05.194 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [48]: URL: https://prod-04.escapefromtarkov.com/client/repeatalbeQuests/activityPeriods, crc: , responseText: .
+2025-11-16 02:10:05.195 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [49]: URL: https://prod-04.escapefromtarkov.com/client/survey, crc: . 
+2025-11-16 02:10:05.595 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [49]: URL: https://prod-04.escapefromtarkov.com/client/survey, crc: , responseText: .
+2025-11-16 02:10:10.304 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [50]: URL: https://prod-04.escapefromtarkov.com/client/checkVersion, crc: . 
+2025-11-16 02:10:10.675 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [50]: URL: https://prod-04.escapefromtarkov.com/client/checkVersion, crc: , responseText: .
+2025-11-16 02:10:15.802 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [52]: URL: https://prod-04.escapefromtarkov.com/client/match/group/invite/cancel-all, crc: . 
+2025-11-16 02:10:15.807 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [51]: URL: https://prod-04.escapefromtarkov.com/client/raid/configuration, crc: . 
+2025-11-16 02:10:16.161 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [51]: URL: https://prod-04.escapefromtarkov.com/client/raid/configuration, crc: , responseText: .
+2025-11-16 02:10:16.162 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [52]: URL: https://prod-04.escapefromtarkov.com/client/match/group/invite/cancel-all, crc: , responseText: .
+2025-11-16 02:10:16.177 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [53]: URL: https://prod-04.escapefromtarkov.com/client/match/group/invite/cancel-all, crc: . 
+2025-11-16 02:10:16.546 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [53]: URL: https://prod-04.escapefromtarkov.com/client/match/group/invite/cancel-all, crc: , responseText: .
+2025-11-16 02:10:16.930 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [54]: URL: https://prod-04.escapefromtarkov.com/client/raid/configuration, crc: . 
+2025-11-16 02:10:17.264 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [54]: URL: https://prod-04.escapefromtarkov.com/client/raid/configuration, crc: , responseText: .
+2025-11-16 02:10:17.300 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [55]: URL: https://prod-04.escapefromtarkov.com/client/match/group/exit_from_menu, crc: . 
+2025-11-16 02:10:17.303 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [56]: URL: https://prod-04.escapefromtarkov.com/client/match/available, crc: . 
+2025-11-16 02:10:17.654 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [55]: URL: https://prod-04.escapefromtarkov.com/client/match/group/exit_from_menu, crc: , responseText: .
+2025-11-16 02:10:17.654 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [56]: URL: https://prod-04.escapefromtarkov.com/client/match/available, crc: , responseText: .
+2025-11-16 02:10:42.401 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [57]: URL: https://prod-04.escapefromtarkov.com/client/match/join, crc: . 
+2025-11-16 02:10:42.892 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [57]: URL: https://prod-04.escapefromtarkov.com/client/match/join, crc: , responseText: .
+2025-11-16 02:10:49.657 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [58]: URL: https://prod-04.escapefromtarkov.com/client/getMetricsConfig, crc: . 
+2025-11-16 02:10:50.008 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [58]: URL: https://prod-04.escapefromtarkov.com/client/getMetricsConfig, crc: , responseText: .
+2025-11-16 02:13:10.019 -05:00|1.0.0.0.41760|Info|backend|---> Request HTTPS, id [59]: URL: https://prod-04.escapefromtarkov.com/client/game/keepalive, crc: . 
+2025-11-16 02:13:10.451 -05:00|1.0.0.0.41760|Info|backend|<--- Response HTTPS, id [59]: URL: https://prod-04.escapefromtarkov.com/client/game/keepalive, crc: , responseText: .

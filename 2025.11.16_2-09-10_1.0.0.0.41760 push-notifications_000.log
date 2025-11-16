@@ -1,0 +1,23 @@
+2025-11-16 02:09:55.357 -05:00|1.0.0.0.41760|Info|push-notifications|NotificationManager: new params received url:  ws:wss://wsn-03.escapefromtarkov.com/push/notifier/getwebsocket/ad7a58aad5683a55a77454bd20a52a717f7c75b819cfca79add6b076315ff52c
+2025-11-16 02:10:44.743 -05:00|1.0.0.0.41760|Info|push-notifications|LongPollingWebSocketRequest result Count:387 MessageType:Text
+2025-11-16 02:10:44.743 -05:00|1.0.0.0.41760|Info|push-notifications|LongPollingWebSocketRequest received:387
+2025-11-16 02:10:44.747 -05:00|1.0.0.0.41760|Info|push-notifications|Got notification | UserConfirmed
+{
+  "type": "userConfirmed",
+  "eventId": "691978f4d3c1dec5bb017f6f",
+  "profileid": "5ea6e6393431850f1b36cfff",
+  "profileToken": "31e0905a3f029d9bf111de03f8220caf",
+  "status": "Busy",
+  "ip": "148.72.169.27",
+  "port": 17011,
+  "sid": "US-STL01G011_6919737b7d1be19a85104c10_16.11.25_09-47-23",
+  "version": "live",
+  "location": "Interchange",
+  "raidMode": "Online",
+  "mode": "deathmatch",
+  "shortId": "N5LGJ9",
+  "additional_info": []
+}
+2025-11-16 02:10:44.747 -05:00|1.0.0.0.41760|Info|push-notifications|NotificationManager.ProcessMessage | Received notification: Type: Ping, Time: 0, Duration: Default, ShowNotification: False
+2025-11-16 02:10:49.664 -05:00|1.0.0.0.41760|Info|push-notifications|LongPollingWebSocketRequest canceled
+2025-11-16 02:10:49.664 -05:00|1.0.0.0.41760|Info|push-notifications|LongPollingWebSocketRequest webSocket disposed
